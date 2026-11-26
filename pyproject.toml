@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lan-inspector"
+version = "1.0.0"
+description = "内网巡检：扫网段存活设备、识别打印机/NAS/监控，输出资产台账与巡检建议"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "唐瑞 (Tang Rui)" }]
+keywords = ["network", "scanner", "it-ops", "asset-inventory", "printer", "cctv"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+lan-inspector = "lan_inspector.cli:main"
+
+[tool.setuptools]
+packages = ["lan_inspector"]
