@@ -92,6 +92,17 @@ python -m lan_inspector 192.168.1.100-150 --timeout 0.3 --workers 128
 | `--html` | 无 | 巡检报告输出路径 |
 | `--max-hosts` | 4096 | 最多扫多少台，防手滑扫整个 /16 |
 
+## 最小示例
+
+[`examples/`](examples/) 里有两个可直接跑的脚本：
+
+```bash
+bash examples/scan-single-ip.sh                # 单 IP 精查，默认 127.0.0.1 本机试跑
+bash examples/scan-subnet.sh 192.168.1.0/24    # 扫网段，换你有权扫描的网段
+```
+
+产物写在 `examples/out/`（已 gitignore）。
+
 ## 为什么用 TCP connect 而不是 SYN 扫描
 
 SYN 扫描（nmap 的 `-sS`）更快更隐蔽，但要 **root 权限 + raw socket**。运维现场往往拿不到 root，或者就是用自己的笔记本临时排查；TCP connect 全平台能用、不需要特权，内网几十台机器的量级完全够。
