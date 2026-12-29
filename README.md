@@ -1,5 +1,7 @@
 # 内网巡检 / 资产台账
 
+[![CI](https://github.com/19X19BTR/lan-inspector/actions/workflows/ci.yml/badge.svg)](https://github.com/19X19BTR/lan-inspector/actions/workflows/ci.yml) [![Python](https://img.shields.io/badge/python-3.9%2B-blue)](https://www.python.org/downloads/) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 直播间的打印机又连不上了、监控半夜掉线、办公网有人抢 IP——现场排查最费时间的不是修，是**先搞清楚这个网段里到底有什么设备**。
 
 这个工具 30 秒扫完一个 /24：谁在线、开了哪些端口、大概是打印机还是 NVR、该注意什么，输出一份 Excel 能直接打开的资产台账和一份 HTML 报告。
